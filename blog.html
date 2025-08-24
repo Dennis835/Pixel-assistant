@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixel Assistant - Our Blog</title>
+    <!-- Tailwind CSS CDN for easy styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Font: Inter (recommended) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Custom styles for the Inter font and any specific overrides */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Ensure images are responsive within their containers */
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800 antialiased">
+
+    <!-- Header Section (Consistent across all pages) -->
+    <header class="bg-gray-900 text-white py-4 shadow-lg rounded-b-lg">
+        <div class="container mx-auto flex flex-col md:flex-row items-center justify-between px-4">
+            <!-- Logo -->
+            <div class="flex-shrink-0 mb-4 md:mb-0">
+                <img src="https://placehold.co/150x50/4f46e5/ffffff?text=Pixel+Studio" alt="Pixel Assistant Logo" class="h-12 rounded-lg">
+            </div>
+
+            <!-- Navigation (Links to separate HTML files) -->
+            <nav class="flex-grow">
+                <ul class="flex flex-col md:flex-row md:space-x-8 space-y-2 md:space-y-0 text-center md:text-left">
+                    <li><a href="portfolio.html" class="text-gray-300 hover:text-blue-400 transition duration-300 px-3 py-2 rounded-md font-medium">Portfolio & Designs</a></li>
+                    <li><a href="services.html" class="text-gray-300 hover:text-blue-400 transition duration-300 px-3 py-2 rounded-md font-medium">Services</a></li>
+                    <li><a href="blog.html" class="text-blue-400 hover:text-blue-300 transition duration-300 px-3 py-2 rounded-md font-medium">Blog</a></li>
+                    <li><a href="contact.html" class="text-gray-300 hover:text-blue-400 transition duration-300 px-3 py-2 rounded-md font-medium">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Blog Hero Banner Section -->
+    <section class="relative bg-gradient-to-r from-orange-600 to-red-600 text-white py-40 md:py-52 overflow-hidden shadow-inner rounded-b-lg">
+        <!-- Background image overlay with subtle pattern -->
+        <div class="absolute inset-0 bg-cover bg-center opacity-100" style="background-image: url('https://i.postimg.cc/sf8p9x8Z/Gemini-Generated-Image-lua7jplua7jplua7-2.png');"></div>
+        <!-- Subtle pattern overlay -->
+        <div class="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg width=\'60\' height=\'60\' viewBox=\'0 0 60 60\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'none\' fill-rule=\'evenodd\'%3E%3Cg fill=\'%239C92AC\' fill-opacity=\'0.1\'%3E%3Cpath d=\'M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zm12 14v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zM2 16v-4h-2v4H0v2h2v4h2v-4h4v-2H4zm0 30v-4h-2v4H0v2h2v4h2v-4h4v-2H4zM14 0v-4h-2v4h-4v2h4v4h2V6h4V4h-4zm0 46v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm12 14v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm12-12v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm12 0v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zM0 2L4 0v4zm10 0L14 0v4zm10 0L24 0v4zm10 0L34 0v4zm10 0L44 0v4zm10 0L54 0v4zM0 58L4 60v-4zm10 0L14 60v-4zm10 0L24 60v-4zm10 0L34 60v-4zm10 0L44 60v-4zm10 0L54 60v-4z\' fill=\'%23525252\'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')] opacity-10"></div>
+        
+        <div class="container mx-auto relative z-10 text-center px-4">
+        </div>
+    </section>
+
+    <!-- Blog Posts Section -->
+    <section class="py-16 md:py-24 bg-white rounded-lg shadow-md mx-4 md:mx-auto my-8 max-w-5xl">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-12 text-center">Latest Articles</h2>
+            
+            <div id="blog-posts-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8">
+                <!-- Blog Post 1: 5 Tips for Designing an Impactful Logo -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-lg transform hover:scale-105 transition duration-300 ease-in-out">
+                    <img src="https://placehold.co/600x350/fca5a5/ffffff?text=Blog+Post+1" alt="5 Tips for Designing an Impactful Logo" class="w-full h-48 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">5 Tips for Designing an Impactful Logo</h3>
+                    <p class="text-gray-600 text-sm mb-3">By Dennis Mwangi | July 24, 2025</p>
+                    <p class="text-700 mb-4">A logo is more than just an image; it's the face of your brand, a visual representation of your values, mission, and identity. A well-designed logo can leave a lasting impression...</p>
+                    <a href="blog-post-1.html" class="text-blue-600 hover:text-blue-800 font-medium">Read More &rarr;</a>
+                </div>
+
+                <!-- Blog Post 2: Maximizing Productivity with a Virtual Assistant -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-lg transform hover:scale-105 transition duration-300 ease-in-out">
+                    <img src="https://i.postimg.cc/15Kz9ZwP/Gemini-Generated-Image-ktyas8ktyas8ktya.png" alt="Maximizing Productivity with a Virtual Assistant" class="w-full h-48 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Maximizing Productivity with a Virtual Assistant</h3>
+                    <p class="text-gray-600 text-sm mb-3">By Dennis Mwangi | July 18, 2025</p>
+                    <p class="text-gray-700 mb-4">In today's fast-paced business world, time is a precious commodity. Small business owners and entrepreneurs often find themselves juggling multiple roles...</p>
+                    <a href="blog-post-2.html" class="text-blue-600 hover:text-blue-800 font-medium">Read More &rarr;</a>
+                </div>
+
+                <!-- Blog Post 3: The Power of Consistent Branding -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-lg transform hover:scale-105 transition duration-300 ease-in-out">
+                    <img src="https://placehold.co/600x350/ec4899/ffffff" alt="The Power of Consistent Branding" class="w-full h-48 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">The Power of Consistent Branding</h3>
+                    <p class="text-gray-600 text-sm mb-3">By Dennis Mwangi | July 10, 2025</p>
+                    <p class="text-gray-700 mb-4">In a competitive market, a strong brand is paramount. But what makes a brand truly powerful and recognizable? The answer often lies in consistency...</p>
+                    <a href="blog-post-3.html" class="text-blue-600 hover:text-blue-800 font-medium">Read More &rarr;</a>
+                </div>
+
+                <!-- Blog Post 4: Essential Tools for Virtual Assistants -->
+                <div class="bg-gray-50 p-6 rounded-lg shadow-lg transform hover:scale-105 transition duration-300 ease-in-out">
+                    <img src="https://placehold.co/600x350/fca5a5/ffffff" alt="Essential Tools for Virtual Assistants" class="w-full h-48 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Essential Tools for Virtual Assistants </h3>
+                    <p class="text-gray-600 text-sm mb-3">By Dennis Mwangi | July 05, 2025</p>
+                    <p class="text-gray-700 mb-4">The life of a virtual assistant is all about efficiency, organization, and seamless communication. To excel in this role and provide top-notch support...</p>
+                    <a href="blog-post-4.html" class="text-blue-600 hover:text-blue-800 font-medium">Read More &rarr;</a>
+                </div>
+
+                <!-- Add more blog posts here by copying and pasting a 'div' block and updating its content -->
+
+            </div>
+            
+            <!-- Optional: Button to view all blog posts (if pagination/more posts needed) -->
+            <div class="mt-8 text-center">
+                <a href="#" class="inline-block bg-orange-600 text-white hover:bg-orange-700 px-8 py-3 rounded-full text-lg font-semibold shadow-xl transition duration-300 ease-in-out transform hover:scale-105">
+                    View All Blog Posts
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section (Consistent across all pages) -->
+    <footer class="bg-gray-900 text-gray-400 py-8 mt-12 rounded-t-lg shadow-inner">
+        <div class="container mx-auto text-center px-4">
+            <p class="text-sm">&copy; 2025 Pixel Assistant. All rights reserved.</p>
+            <div class="flex justify-center space-x-4 mt-4">
+                <!-- Social Media Links (Optional) -->
+                <a href="#" class="text-gray-400 hover:text-blue-400 transition duration-300">Facebook</a>
+                <a href="#" class="text-gray-400 hover:text-blue-400 transition duration-300">Twitter</a>
+                <a href="#" class="text-gray-400 hover:text-blue-400 transition duration-300">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
